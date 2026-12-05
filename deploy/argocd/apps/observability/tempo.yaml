@@ -15,7 +15,7 @@ spec:
       helm:
         valueFiles:
           - $values/deploy/observability/values/tempo.yaml
-    - repoURL: "https://github.com/RajeshGajengi/microservice-eks-argocd.gitt"
+    - repoURL: "https://github.com/RajeshGajengi/microservice-eks-argocd.git"
       targetRevision: main
       ref: values
   destination:
