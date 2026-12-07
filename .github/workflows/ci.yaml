@@ -248,3 +248,4 @@ jobs:
           git add deploy/helm/banking-platform/values.yaml
           git commit -m "ci(gitops): bump image tags to ${NEW_TAG} [skip ci]"
           git push origin main
+
